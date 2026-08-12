@@ -4,7 +4,8 @@ This project operates on a highly imbalanced dataset where fraud accounts for on
 ## Dataset Attribution
 The data used in this project is the Credit Card Fraud Detection dataset, originally collected and analyzed during a research collaboration of Worldline and the Machine Learning Group (http://mlg.ulb.ac.be) of ULB (Université Libre de Bruxelles).
 
-Source: Kaggle: Credit Card Fraud Detection
+Source: Kaggle: Credit Card Fraud Detection 
+Download dataset here: https://www.kaggle.com/datasets/dhrubangtalukdar/cybersecurity-threat-detection-dataset
 
 Description: Contains transactions made by European cardholders in September 2013. It presents 492 frauds out of 284,807 transactions over two days.
 
